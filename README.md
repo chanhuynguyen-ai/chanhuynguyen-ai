@@ -2,203 +2,98 @@
 
 # Nguyen Chan Huy
 
-**ROBOTICS • SIMULATION • COMPUTER VISION**
+### Robotics & Simulation Engineer
 
-Engineering robotic systems from virtual models and physics-based simulation to motion control and real-world integration.
+**Robotics · Digital Twins · Computer Vision · Edge AI · Embedded Systems**
+
+I design and integrate intelligent robotic systems, from physics-based simulation and motion control to real-world hardware deployment.
+
+[LinkedIn](https://www.linkedin.com/in/huy-chan-nguyen-robot-ai/) · [GitHub Projects](https://github.com/chanhuynguyen-ai?tab=repositories)
 
 </div>
 
 ---
 
-## About Me
+## About
 
-I am a **Robotics & Simulation Engineer** focused on building intelligent robotic systems through robot modeling, physics-based simulation, motion control, and software-hardware integration.
+I am a Robotics & Simulation Engineer working across **robot modeling, physics-based simulation, motion control, computer vision, embedded systems, and AI**.
 
-My work combines **industrial robotics, autonomous mobile robots, digital twins, computer vision, embedded systems, and artificial intelligence**. I use simulation to study robotic behavior, evaluate motion and control strategies, and validate engineering concepts before physical deployment. I also work on embedded robot integration, low-level control, and sensor-actuator interfaces using microcontrollers and ROS 2. My broader interests include edge AI, robot learning, and LLM-powered applications.
+My work connects virtual engineering with physical systems. I use simulation and digital twins to evaluate robot behavior, validate motion and control strategies, and reduce integration risk before deployment. I also build edge-AI and embedded solutions that connect sensors, actuators, firmware, and software into reliable robotic products.
 
-**Engineering philosophy:** Model the system. Simulate its behavior. Validate the motion. Integrate with real hardware.
+**Engineering approach**
 
-## 🧰 Languages & Tools
+> Model the system. Simulate its behavior. Validate the motion. Integrate with real hardware.
 
-### 🤖 Robotics & Control Systems
+## Core Expertise
 
-![ROS 2](https://img.shields.io/badge/ROS_2-0A0F0B?style=for-the-badge&logo=ros&logoColor=ABD200)
-![micro-ROS](https://img.shields.io/badge/micro--ROS-0A0F0B?style=for-the-badge&logo=ros&logoColor=ABD200)
-![C++](https://img.shields.io/badge/C%2B%2B-0A0F0B?style=for-the-badge&logo=cplusplus&logoColor=ABD200)
-![Python](https://img.shields.io/badge/Python-0A0F0B?style=for-the-badge&logo=python&logoColor=ABD200)
-![Kinematics](https://img.shields.io/badge/Kinematics-0A0F0B?style=for-the-badge)
-![Motion Control](https://img.shields.io/badge/Motion_Control-0A0F0B?style=for-the-badge)
-![Path Planning](https://img.shields.io/badge/Path_Planning-0A0F0B?style=for-the-badge)
-![SCARA](https://img.shields.io/badge/SCARA-0A0F0B?style=for-the-badge)
-![AGV / AMR](https://img.shields.io/badge/AGV_%2F_AMR-0A0F0B?style=for-the-badge)
+| Area | Technologies and focus |
+| :--- | :--- |
+| **Robotics & control** | ROS 2, micro-ROS, C++, Python, kinematics, motion planning, feedback control, SCARA, AGV/AMR |
+| **Simulation & digital twins** | Gazebo, MuJoCo, URDF, SDF, MJCF, Blender, robot modeling, dynamics, collision checking, virtual workcells |
+| **Computer vision & edge AI** | OpenCV, YOLO, PyTorch, NCNN, NVIDIA Jetson, detection, segmentation, tracking, real-time inference |
+| **Embedded systems** | ESP32-S3, Raspberry Pi, Embedded C++, Embedded Linux, firmware, motor control, IMU, encoders, DDS |
+| **AI & intelligent applications** | Machine learning, deep learning, reinforcement learning, LLM, RAG, NumPy, Pandas |
+| **Software integration** | FastAPI, Next.js, TypeScript, PostgreSQL, Docker, Git, Linux |
 
-### 🧊 Robot Simulation & Digital Twin
+## Professional Experience
 
-![Gazebo](https://img.shields.io/badge/Gazebo-0A0F0B?style=for-the-badge)
-![MuJoCo](https://img.shields.io/badge/MuJoCo-0A0F0B?style=for-the-badge)
-![URDF](https://img.shields.io/badge/URDF-0A0F0B?style=for-the-badge)
-![SDF](https://img.shields.io/badge/SDF-0A0F0B?style=for-the-badge)
-![MJCF](https://img.shields.io/badge/MJCF-0A0F0B?style=for-the-badge)
-![Blender](https://img.shields.io/badge/Blender-0A0F0B?style=for-the-badge&logo=blender&logoColor=ABD200)
-![Physics Simulation](https://img.shields.io/badge/Physics_Simulation-0A0F0B?style=for-the-badge)
-![Digital Twin](https://img.shields.io/badge/Digital_Twin-0A0F0B?style=for-the-badge)
-![Robot Modeling](https://img.shields.io/badge/Robot_Modeling-0A0F0B?style=for-the-badge)
+### DAT Group · AI & Computer Vision Engineering
 
-### 👁️ Computer Vision & Edge AI
+**Smart Elevator AI**
 
-![OpenCV](https://img.shields.io/badge/OpenCV-0A0F0B?style=for-the-badge&logo=opencv&logoColor=ABD200)
-![YOLO](https://img.shields.io/badge/YOLO-0A0F0B?style=for-the-badge)
-![PyTorch](https://img.shields.io/badge/PyTorch-0A0F0B?style=for-the-badge&logo=pytorch&logoColor=ABD200)
-![NCNN](https://img.shields.io/badge/NCNN-0A0F0B?style=for-the-badge)
-![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson-0A0F0B?style=for-the-badge&logo=nvidia&logoColor=ABD200)
-![Object Detection](https://img.shields.io/badge/Object_Detection-0A0F0B?style=for-the-badge)
-![Segmentation](https://img.shields.io/badge/Segmentation-0A0F0B?style=for-the-badge)
-![Real-time Vision](https://img.shields.io/badge/Real--time_Vision-0A0F0B?style=for-the-badge)
+Developing intelligent elevator systems that combine real-time computer vision, edge AI, monitoring, backend services, and AI-powered applications.
 
-### 🔌 Embedded Systems & Firmware
+- Building real-time visual perception and AI inference pipelines
+- Integrating edge AI into smart elevator applications
+- Developing backend services, monitoring, and system integrations
 
-![ESP32](https://img.shields.io/badge/ESP32-0A0F0B?style=for-the-badge&logo=espressif&logoColor=ABD200)
-![ESP32-S3](https://img.shields.io/badge/ESP32--S3-0A0F0B?style=for-the-badge&logo=espressif&logoColor=ABD200)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-0A0F0B?style=for-the-badge&logo=raspberrypi&logoColor=ABD200)
-![Embedded C++](https://img.shields.io/badge/Embedded_C%2B%2B-0A0F0B?style=for-the-badge&logo=cplusplus&logoColor=ABD200)
-![micro-ROS](https://img.shields.io/badge/micro--ROS-0A0F0B?style=for-the-badge&logo=ros&logoColor=ABD200)
-![Embedded Linux](https://img.shields.io/badge/Embedded_Linux-0A0F0B?style=for-the-badge&logo=linux&logoColor=ABD200)
-![Firmware](https://img.shields.io/badge/Firmware-0A0F0B?style=for-the-badge)
-![Motor Control](https://img.shields.io/badge/Motor_Control-0A0F0B?style=for-the-badge)
-![Sensor Integration](https://img.shields.io/badge/Sensor_Integration-0A0F0B?style=for-the-badge)
-![IMU](https://img.shields.io/badge/IMU-0A0F0B?style=for-the-badge)
-![Encoders](https://img.shields.io/badge/Encoders-0A0F0B?style=for-the-badge)
-![DDS](https://img.shields.io/badge/DDS-0A0F0B?style=for-the-badge)
+**Stack:** `Python` `YOLO` `OpenCV` `Edge AI` `FastAPI`
 
-### 🧠 Artificial Intelligence & Robot Learning
+### FIAI Smart Factory · Robotics & Simulation Engineering
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-0A0F0B?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-0A0F0B?style=for-the-badge)
-![Reinforcement Learning](https://img.shields.io/badge/Reinforcement_Learning-0A0F0B?style=for-the-badge)
-![LLM](https://img.shields.io/badge/LLM-0A0F0B?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-0A0F0B?style=for-the-badge)
-![NumPy](https://img.shields.io/badge/NumPy-0A0F0B?style=for-the-badge&logo=numpy&logoColor=ABD200)
-![Pandas](https://img.shields.io/badge/Pandas-0A0F0B?style=for-the-badge&logo=pandas&logoColor=ABD200)
+**Smart Factory & Industrial Robotics**
 
-### 🌐 Software & System Integration
+Researching and developing robotic automation and factory digital twins for industrial manipulators, mobile robots, and simulation-driven engineering.
 
-![FastAPI](https://img.shields.io/badge/FastAPI-0A0F0B?style=for-the-badge&logo=fastapi&logoColor=ABD200)
-![Next.js](https://img.shields.io/badge/Next.js-0A0F0B?style=for-the-badge&logo=nextdotjs&logoColor=ABD200)
-![TypeScript](https://img.shields.io/badge/TypeScript-0A0F0B?style=for-the-badge&logo=typescript&logoColor=ABD200)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0A0F0B?style=for-the-badge&logo=postgresql&logoColor=ABD200)
-![Docker](https://img.shields.io/badge/Docker-0A0F0B?style=for-the-badge&logo=docker&logoColor=ABD200)
-![Git](https://img.shields.io/badge/Git-0A0F0B?style=for-the-badge&logo=git&logoColor=ABD200)
-![Linux](https://img.shields.io/badge/Linux-0A0F0B?style=for-the-badge&logo=linux&logoColor=ABD200)
+- Modeling and simulating SCARA robots and AGVs
+- Developing motion planning, robot coordination, and virtual workcell validation
+- Integrating ROS 2 systems into factory digital-twin workflows
 
----
-## 💼 Professional Experience
+**Stack:** `ROS 2` `Gazebo` `MuJoCo` `SCARA` `AGV` `Digital Twin`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Selected Projects
 
-<img alt="DAT Group" src="https://img.shields.io/badge/DAT_GROUP-ABD200?style=for-the-badge&logoColor=0A0F0B" />
+### [ROS 2 Autonomous Vision Robot](https://github.com/chanhuynguyen-ai/ros2-autonomous-vision-robot)
 
-<h3>Smart Elevator AI</h3>
+Model-scale autonomous mobile robot integrating ROS 2, micro-ROS, real-time visual perception, lane geometry, closed-loop control, and embedded hardware.
 
-<p><b>AI & Computer Vision Engineering</b></p>
+`ROS 2` `micro-ROS` `C++` `OpenCV` `NCNN`
 
-<p>Development of intelligent elevator systems integrating real-time computer vision, edge AI, intelligent monitoring, and AI-powered services.</p>
+### [Industrial 6-DOF Robot](https://github.com/chanhuynguyen-ai/ROBOT-6DOF)
 
-<ul>
-<li>Real-time visual perception and AI inference.</li>
-<li>Edge AI integration for smart elevator applications.</li>
-<li>Backend services, monitoring, and system integration.</li>
-</ul>
+Industrial manipulator project centered on six-degree-of-freedom robot architecture and motion-focused system development.
 
-<p><code>Python</code> <code>YOLO</code> <code>OpenCV</code> <code>Edge AI</code> <code>FastAPI</code></p>
+`Industrial Robotics` `6-DOF` `Manipulators`
 
-</td>
-<td width="50%" valign="top">
+### [JetRacer Autonomous Robot](https://github.com/chanhuynguyen-ai/ROBOT-jetracer-auto-car)
 
-<img alt="FIAI Smart Factory" src="https://img.shields.io/badge/FIAI_SMART_FACTORY-ABD200?style=for-the-badge&logoColor=0A0F0B" />
+NVIDIA Jetson-based mobile robot platform for real-time camera processing, remote control, and assisted or autonomous driving experiments.
 
-<h3>Smart Factory & Industrial Robotics</h3>
+`NVIDIA Jetson` `Python` `Edge AI`
 
-<p><b>Robotics & Simulation Engineering</b></p>
+### [ElevatorAI Edge Platform](https://github.com/chanhuynguyen-ai/ElevatorAI-Edge-Platform)
 
-<p>Research and development of robotic automation and factory digital twins, focusing on industrial manipulators, mobile robots, and simulation-driven engineering.</p>
+AI-powered elevator platform for real-time computer vision, intelligent monitoring, and AI services.
 
-<ul>
-<li>SCARA robot and AGV modeling and simulation.</li>
-<li>Motion planning, robot coordination, and virtual workcell validation.</li>
-<li>Factory digital twin development and ROS 2 system integration.</li>
-</ul>
+`Python` `YOLO` `FastAPI` `PostgreSQL` `LLM`
 
-<p><code>ROS 2</code> <code>Gazebo</code> <code>MuJoCo</code> <code>SCARA</code> <code>AGV</code> <code>Digital Twin</code></p>
+### [Pro-MPT](https://github.com/chanhuynguyen-ai/Pro-MPT)
 
-</td>
-</tr>
-</table>
+AI workspace for prompt engineering, retrieval, AI chat, and LLM-powered workflows.
 
+`LLM` `RAG` `Next.js` `TypeScript`
 
----
-## 🧠 Engineering Focus
-
-| Area | Core Stack | Engineering Focus |
-| :--- | :--- | :--- |
-| **Robotics & Control** | `ROS 2` `micro-ROS` `C++` `Python` | SCARA, manipulators, AGV/AMR, kinematics, motion planning and feedback control |
-| **Simulation & Digital Twin** | `Gazebo` `MuJoCo` `URDF` `SDF` `MJCF` | Robot modeling, joint dynamics, collision checking, virtual workcells and factory workflows |
-| **Computer Vision & Edge AI** | `OpenCV` `YOLO` `PyTorch` `NCNN` | Detection, segmentation, tracking, geometric perception and real-time inference |
-| **Embedded Systems & Firmware** | `ESP32-S3` `Raspberry Pi 5` `micro-ROS` `C++` | Embedded robot integration, sensor feedback, actuator interfaces and low-level motor control |
-| **AI & Robot Learning** | `Python` `PyTorch` `RL` `LLM` `RAG` | Learning-based control experiments and intelligent applications |
-| **Software & Integration** | `FastAPI` `Next.js` `PostgreSQL` `Docker` | APIs, monitoring, dashboards, data management and deployment |
-
----
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>ROS 2 Autonomous Vision Robot</h3>
-<p>Model-scale autonomous mobile robot integrating ROS 2, micro-ROS, real-time visual perception, lane geometry, closed-loop control, and embedded hardware.</p>
-<p><code>ROS 2</code> <code>micro-ROS</code> <code>C++</code> <code>OpenCV</code> <code>NCNN</code></p>
-<a href="https://github.com/chanhuynguyen-ai/ros2-autonomous-vision-robot"><img alt="View ROS 2 robot repository" src="https://img.shields.io/badge/VIEW_REPOSITORY-ABD200?style=for-the-badge&logo=github&logoColor=0A0F0B" /></a>
-</td>
-<td width="50%" valign="top">
-<h3>Industrial 6-DOF Robot</h3>
-<p>Industrial robotic manipulator project centered on a six-degree-of-freedom robot architecture.</p>
-<p><code>Industrial Robotics</code> <code>6-DOF</code> <code>Manipulators</code></p>
-<a href="https://github.com/chanhuynguyen-ai/ROBOT-6DOF"><img alt="View 6-DOF robot repository" src="https://img.shields.io/badge/VIEW_REPOSITORY-ABD200?style=for-the-badge&logo=github&logoColor=0A0F0B" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>JetRacer Autonomous Robot</h3>
-<p>NVIDIA Jetson-based mobile robot platform for real-time camera processing, remote control, and assisted/autonomous driving experiments.</p>
-<p><code>NVIDIA Jetson</code> <code>Python</code> <code>Edge AI</code></p>
-<a href="https://github.com/chanhuynguyen-ai/ROBOT-jetracer-auto-car"><img alt="View JetRacer repository" src="https://img.shields.io/badge/VIEW_REPOSITORY-ABD200?style=for-the-badge&logo=github&logoColor=0A0F0B" /></a>
-</td>
-<td width="50%" valign="top">
-<h3>Ball Balancing Robot</h3>
-<p>Automatic control engineering project on the design and development of a robotic ball-balancing system on a planar surface.</p>
-<p><code>Feedback Control</code> <code>System Dynamics</code> <code>Robotics</code></p>
-<a href="https://github.com/chanhuynguyen-ai/Design-And-Manufacture-Of-A-Ball-Balancing-Robot-On-A-Flat-Surface."><img alt="View ball balancing robot repository" src="https://img.shields.io/badge/VIEW_REPOSITORY-ABD200?style=for-the-badge&logo=github&logoColor=0A0F0B" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>ElevatorAI Edge Platform</h3>
-<p>AI-powered elevator platform for real-time computer vision, intelligent monitoring, and AI services.</p>
-<p><code>Python</code> <code>YOLO</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>LLM</code></p>
-<a href="https://github.com/chanhuynguyen-ai/ElevatorAI-Edge-Platform"><img alt="View ElevatorAI repository" src="https://img.shields.io/badge/VIEW_REPOSITORY-ABD200?style=for-the-badge&logo=github&logoColor=0A0F0B" /></a>
-</td>
-<td width="50%" valign="top">
-<h3>Pro-MPT</h3>
-<p>AI workspace for prompt engineering, retrieval, AI chat, and LLM-powered workflows.</p>
-<p><code>LLM</code> <code>RAG</code> <code>Next.js</code> <code>TypeScript</code></p>
-<a href="https://github.com/chanhuynguyen-ai/Pro-MPT"><img alt="View Pro-MPT repository" src="https://img.shields.io/badge/VIEW_REPOSITORY-ABD200?style=for-the-badge&logo=github&logoColor=0A0F0B" /></a>
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Analytics
+## GitHub Activity
 
 <div align="center">
 
@@ -215,6 +110,6 @@ My work combines **industrial robotics, autonomous mobile robots, digital twins,
 
 **Build in simulation. Validate through engineering. Deploy with confidence.**
 
-<a href="https://www.linkedin.com/in/huy-chan-nguyen-robot-ai/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LET'S_CONNECT-ABD200?style=for-the-badge&logo=linkedin&logoColor=0A0F0B" /></a>
+[Connect on LinkedIn](https://www.linkedin.com/in/huy-chan-nguyen-robot-ai/)
 
 </div>
